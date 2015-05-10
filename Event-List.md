@@ -1,0 +1,228 @@
+#### Application
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
+| post.app.initialise            |                          |
+| post.app.ecommerce             |                          |
+| post.app.route                 |                          |
+| post.app.dispatch              |                          |
+| post.app.render                |                          |
+
+#### Loader
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
+| pre.load.controller            | (array)event_args        |
+| post.load.controller           | return                   |
+| pre.load.model                 | (string)model            |
+| post.load.model                | (object)model            |
+| pre.load.view                  | (array)event_args        |
+| post.load.view                 | (string)output           |
+| pre.load.library               | (string)library          |
+| post.load.library              | (string)library          |
+| pre.load.helper                | (string)helper           |
+| post.load.helper               | (string)helper           |
+| pre.load.config                | (string)config           |
+| post.load.config               | (string)config           |
+| pre.load.language              | (string)language         |
+| post.load.language             | (string)language         |
+
+#### Products, Attributes, Categories, Options, Downloads
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.product.add               | (array)data              |
+| post.admin.product.add              | (int)product_id          |
+| pre.admin.product.edit              | (array)data              |
+| post.admin.product.edit             | (int)product_id          |
+| pre.admin.product.delete            | (int)product_id          |
+| post.admin.product.delete           | (int)product_id          |
+| pre.admin.attribute.add             | (array)data              |
+| post.admin.attribute.add            | (int)attribute_id        |
+| pre.admin.attribute.edit            | (array)data              |
+| post.admin.attribute.edit           | (int)attribute_id        |
+| pre.admin.attribute.delete          | (int)attribute_id        |
+| post.admin.attribute.delete         | (int)attribute_id        |
+| pre.admin.attribute_group.add       | (array)data              |
+| post.admin.attribute_group.add      | (int)attribute_group_id  |
+| pre.admin.attribute_group.edit      | (array)data              |
+| post.admin.attribute_group.edit     | (int)attribute_group_id  |
+| pre.admin.attribute_group.delete    | (int)attribute_group_id  |
+| post.admin.attribute_group.delete   | (int)attribute_group_id  |
+| pre.admin.category.add              | (array)data              |
+| post.admin.category.add             | (int)category_id         |
+| pre.admin.category.edit             | (array)data              |
+| post.admin.category.edit            | (int)category_id         |
+| pre.admin.category.delete           | (int)category_id         |
+| post.admin.category.delete          | (int)category_id         |
+| pre.admin.option.add                | (array)data              |
+| post.admin.option.add               | (int)option_id           |
+| pre.admin.option.edit               | (array)data              |
+| post.admin.option.edit              | (int)option_id           |
+| pre.admin.option.delete             | (int)option_id           |
+| post.admin.option.delete            | (int)option_id           |
+| pre.admin.download.add              | (array)data              |
+| post.admin.download.add             | (int)download_id         |
+| pre.admin.download.edit             | (array)data              |
+| post.admin.download.edit            | (int)download_id         |
+| pre.admin.download.delete           | (int)download_id         |
+| post.admin.download.delete          | (int)download_id         |
+
+#### Information, Banners and Layouts
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.add.information               | (array)data              |
+| post.admin.add.information              | (int)information_id      |
+| pre.admin.edit.information              | (array)data              |
+| post.admin.edit.information             | (int)information_id      |
+| pre.admin.delete.information            | (int)information_id      |
+| post.admin.delete.information           | (int)information_id      |
+| pre.admin.banner.add                    | (array)data              |
+| post.admin.banne.addr                   | (int)banner_id           |
+| pre.admin.banner.edit                   | (array)data              |
+| post.admin.banner.edit                  | (int)banner_id           |
+| pre.admin.banner.delete                 | (int)banner_id           |
+| post.admin.banner.delete                | (int)banner_id           |
+| pre.admin.layout.add                    | (array)data              |
+| post.admin.layout.add                   | (int)layout_id           |
+| pre.admin.layout.edit                   | (array)data              |
+| post.admin.layout.edit                  | (int)layout_id           |
+| pre.admin.layout.delete                 | (int)layout_id           |
+| post.admin.layout.delete                | (int)layout_id           |
+
+#### Filters
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.filter.add                    |                          |
+| post.admin.filter.add                   | (int)filter_id           |
+| pre.admin.filter.edit                   |                          |
+| post.admin.filter.edit                  | (int)filter_id           |
+| pre.admin.filter.delete                 | (int)filter_id           |
+| post.admin.filter.delete                | (int)filter_id           |
+
+#### Manufacturers
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.manufacturer.add              |                          |
+| post.admin.manufacturer.add             | (int)manufacturer_id     |
+| pre.admin.manufacturer.edit             |                          |
+| post.admin.manufacturer.edit            | (int)manufacturer_id     |
+| pre.admin.manufacturer.delete           | (int)manufacturer_id     |
+| post.admin.manufacturer.delete          | (int)manufacturer_id     |
+
+#### Recurring Profiles
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.recurring.add                 | (array)data              |
+| post.admin.recurring.add                | (int)recurring_id        |
+| pre.admin.recurring.edit                | (array)data              |
+| post.admin.recurring.edit               | (int)recurring_id        |
+| pre.admin.recurring.delete              | (int)recurring_id        |
+| post.admin.recurring.delete             | (int)recurring_id        |
+
+#### Reviews
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.review.add                    | (array)data              |
+| post.admin.review.add                   | (int)review_id           |
+| pre.admin.review.edit                   | (array)data              |
+| post.admin.review.edit                  | (int)review_id           |
+| pre.admin.review.delete                 | (int)review_id           |
+| post.admin.review.delete                | (int)review_id           |
+
+#### Marketing
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.marketing.add                 |                          |
+| post.admin.marketing.add                | (int)marketing_id        |
+| pre.admin.marketing.edit                |                          |
+| post.admin.marketing.edit               | (int)marketing_id        |
+| pre.admin.marketing.delete              | (int)marketing_id        |
+| post.admin.marketing.delete             | (int)marketing_id        |
+
+#### Coupons
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.coupon.add                    | (array)data              |
+| post.admin.coupon.add                   | (int)coupon_id           |
+| pre.admin.coupon.edit                   | (array)data              |
+| post.admin.coupon.edit                  | (int)coupon_id           |
+| pre.admin.coupon.delete                 | (int)coupon_id           |
+| post.admin.coupon.delete                | (int)coupon_id           |
+
+#### Stores and backups
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.store.add                     |                          |
+| post.admin.store.add                    | (int)store_id            |
+| pre.admin.store.edit                    |                          |
+| post.admin.store.edit                   | (int)store_id            |
+| pre.admin.store.delete                  | (int)store_id            |
+| post.admin.store.delete                 | (int)store_id            |
+| pre.admin.backup                        | (array)tables            |
+| post.admin.backup                       |                          |
+
+#### Affiliates
+| Event name                          | Params                   |
+| ------------------------------------|:------------------------:|
+| pre.admin.affiliate.add                 | (array)data              |
+| post.admin.affiliate.add                | (int)affiliate_id        |
+| pre.admin.affiliate.edit                | (array)data              |
+| post.admin.affiliate.edit               | (int)affiliate_id        |
+| pre.admin.affiliate.delete              | (int)affiliate_id        |
+| post.admin.affiliate.delete             | (int)affiliate_id        |
+| pre.admin.affiliate.approve             | (int)affiliate_id        |
+| post.admin.affiliate.approve            | (int)affiliate_id        |
+| pre.admin.affiliate.transaction.add     | (int)affiliate_id        |
+| post.admin.affiliate.transaction.add    | (int)affiliate_transaction_id |
+| pre.admin.affiliate.transaction.delete  | (int)order_id            |
+| post.admin.affiliate.transaction.delete | (int)order_id            |
+
+#### Customer
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
+| pre.customer.logout            |                          |
+| post.customer.logout           |                          |
+| pre.customer.login             |                          |
+| post.customer.login            |                          |
+| pre.customer.add               | (array)data              |
+| post.customer.add              | (int)customer_id         |
+| pre.customer.edit              | (array)data              |
+| post.customer.edit             | (int)customer_id         |
+| pre.customer.password.edit     |                          |
+| post.customer.password.edit    |                          |
+| pre.customer.newsletter.edit   |                          |
+| pre.customer.newsletter.edit   |                          |
+| pre.customer.address.add       | (array)data              |
+| post.customer.address.add      | (int)address_id          |
+| pre.customer.address.edit      | (array)data              |
+| post.customer.address.edit     | (int)address_id          |
+| pre.customer.address.delete    | (int)address_id          |
+| post.customer.address.delete   | (int)address_id          |
+| pre.return.add                 | (array)data              |
+| post.return.add                | (int)return_id           |
+| pre.review.add                 | (array)data              |
+| post.review.add                | (int)review_id           |
+
+#### Affiliate
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
+| pre.affiliate.add              | (array)data              |
+| post.affiliate.add             | (int)affiliate_id        |
+| pre.affiliate.edit             | (array)data              |
+| post.affiliate.edit            | (int)affiliate_id        |
+| pre.affiliate.payment.edit     | (array)data              |
+| post.affiliate.payment.edit    | (int)affiliate_id        |
+| pre.affiliate.password.edit    | (int)affiliate_id        |
+| post.affiliate.password.edit   | (int)affiliate_id        |
+| pre.affiliate.transaction.add  | (array)data              |
+| post.affiliate.transaction.add | (int)affiliate_transaction_id |
+
+#### Order
+| Event name                     | Params                   |
+| -------------------------------|:------------------------:|
+| pre.order.add                  | (array)data              |
+| post.order.add                 | (int)order_id            |
+| pre.order.edit                 | (array)data              |
+| post.order.edit                | (int)order_id            |
+| pre.order.delete               | (int)order_id            |
+| post.order.delete              | (int)order_id            |
+| pre.order.history.add          | (int)order_id            |
+| post.order.history.add         | (int)order_id            |
