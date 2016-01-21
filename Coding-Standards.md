@@ -5,6 +5,13 @@ Arastta tries to adhere the coding standards defined in the [PSR-1](http://www.p
 * PSR-1: [Side Effects](http://www.php-fig.org/psr/psr-1/#2-3-side-effects)
 * PSR-2: [Lines](http://www.php-fig.org/psr/psr-2/#2-3-lines)
 
+Also, here is the file for PhpStorm:
+[Arastta.xml](https://gist.github.com/burakcakirel/74258ba293b7e7ea594e)
+Copy the file to:
+* Mac ```~/Library/Preferences/WebIdeXX/config/codestyles/Arastta.xml```
+* Windows ```<User home>\.WebIdeXX\config\codestyles\Arastta.xml```
+* Linux ```~/.WebIdeXX/config/codestyles/Arastta.xml```
+
 ***
 Additionally, here is the other coding standards for Arastta:
 
